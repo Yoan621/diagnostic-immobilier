@@ -1,0 +1,16 @@
+/*
+Theme Name:  Pure Scrollytelling
+Theme URI:   https://auditetdiagnostics.fr
+Author:      Audit & Diagnostics
+Author URI:  https://auditetdiagnostics.fr
+Description: Thème one-page scroll storytelling pour auditetdiagnostics.fr — diagnostics immobiliers certifiés Bordeaux & Gironde.
+Version:     1.0.0
+License:     Private
+Text Domain: pure-scrollytelling
+*/
+
+/*
+ * All styles are loaded from assets/css/style.css via wp_enqueue_style().
+ * This file is intentionally minimal — it satisfies the WordPress theme
+ * requirement for a style.css with a valid theme header.
+ */

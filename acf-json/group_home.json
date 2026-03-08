@@ -1,0 +1,242 @@
+[
+  {
+    "key": "group_home",
+    "title": "Champs — Page d'accueil",
+    "fields": [
+      {
+        "key": "field_pst_001",
+        "label": "Badge localisation (héro)",
+        "name": "2_localisation_en_tete",
+        "type": "text",
+        "instructions": "Texte affiché dans le badge localisation de la section héro. Peut contenir un emoji.",
+        "required": 0,
+        "default_value": "📍 Bordeaux & Gironde",
+        "placeholder": "📍 Bordeaux & Gironde",
+        "maxlength": 80,
+        "wrapper": { "width": "", "class": "", "id": "" }
+      },
+      {
+        "key": "field_pst_002",
+        "label": "Titre H1 (héro)",
+        "name": "1_h2_diagnostic_immobilier",
+        "type": "text",
+        "instructions": "Titre H1 principal affiché dans la section héro.",
+        "required": 0,
+        "default_value": "Vente et location : tous vos diagnostics immobiliers",
+        "placeholder": "",
+        "maxlength": 160,
+        "wrapper": { "width": "", "class": "", "id": "" }
+      },
+      {
+        "key": "field_pst_003",
+        "label": "Pourquoi choisir Audit & Diagnostics ?",
+        "name": "6_pourquoi_choisir",
+        "type": "wysiwyg",
+        "instructions": "Contenu HTML de la section 'Pourquoi nous choisir'. Si vide, affiche les 3 cards statiques.",
+        "required": 0,
+        "default_value": "",
+        "tabs": "all",
+        "toolbar": "basic",
+        "media_upload": 0,
+        "delay": 0,
+        "wrapper": { "width": "", "class": "", "id": "" }
+      },
+      {
+        "key": "field_pst_004",
+        "label": "Tous les diagnostics couverts",
+        "name": "3-h2_tous_les_diagnostics_couverts_",
+        "type": "wysiwyg",
+        "instructions": "Contenu HTML de la section diagnostics. Si vide, affiche la grille statique des 8 cards.",
+        "required": 0,
+        "default_value": "",
+        "tabs": "all",
+        "toolbar": "full",
+        "media_upload": 0,
+        "delay": 0,
+        "wrapper": { "width": "", "class": "", "id": "" }
+      },
+      {
+        "key": "field_pst_005",
+        "label": "Avis clients",
+        "name": "5_bloc_avis",
+        "type": "repeater",
+        "instructions": "Avis clients affichés dans le carrousel. Si vide, les 5 avis Google statiques s'affichent.",
+        "required": 0,
+        "min": 0,
+        "max": 0,
+        "layout": "block",
+        "button_label": "Ajouter un avis",
+        "wrapper": { "width": "", "class": "", "id": "" },
+        "sub_fields": [
+          {
+            "key": "field_pst_051",
+            "label": "Nom du client",
+            "name": "client_name",
+            "type": "text",
+            "required": 1,
+            "default_value": "",
+            "placeholder": "Marie D.",
+            "maxlength": 100,
+            "wrapper": { "width": "40", "class": "", "id": "" }
+          },
+          {
+            "key": "field_pst_052",
+            "label": "Note (1 à 5)",
+            "name": "rating",
+            "type": "number",
+            "required": 1,
+            "default_value": 5,
+            "min": 1,
+            "max": 5,
+            "step": 1,
+            "wrapper": { "width": "20", "class": "", "id": "" }
+          },
+          {
+            "key": "field_pst_053",
+            "label": "Commentaire",
+            "name": "comment",
+            "type": "wysiwyg",
+            "required": 1,
+            "default_value": "",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0,
+            "wrapper": { "width": "100", "class": "", "id": "" }
+          }
+        ]
+      },
+      {
+        "key": "field_pst_006",
+        "label": "Titre FAQ (H2)",
+        "name": "7_faq",
+        "type": "text",
+        "instructions": "Titre H2 de la section FAQ.",
+        "required": 0,
+        "default_value": "Questions fréquentes sur le diagnostic immobilier à Bordeaux",
+        "placeholder": "",
+        "maxlength": 255,
+        "wrapper": { "width": "", "class": "", "id": "" }
+      },
+      {
+        "key": "field_pst_011",
+        "label": "FAQ — Accordéon (wysiwyg)",
+        "name": "accordeon",
+        "type": "wysiwyg",
+        "instructions": "HTML complet de l'accordéon FAQ. Coller le markup .faq__item directement. Si vide, les 8 questions statiques s'affichent.",
+        "required": 0,
+        "default_value": "",
+        "tabs": "all",
+        "toolbar": "full",
+        "media_upload": 0,
+        "delay": 0,
+        "wrapper": { "width": "", "class": "", "id": "" }
+      },
+      {
+        "key": "field_pst_007",
+        "label": "FAQ — Questions / Réponses (repeater legacy)",
+        "name": "8_accordeon_",
+        "type": "repeater",
+        "instructions": "Items de l'accordéon FAQ. Si vide, les 8 questions statiques s'affichent. Le premier item s'ouvre par défaut.",
+        "required": 0,
+        "min": 0,
+        "max": 0,
+        "layout": "block",
+        "button_label": "Ajouter une question",
+        "wrapper": { "width": "", "class": "", "id": "" },
+        "sub_fields": [
+          {
+            "key": "field_pst_071",
+            "label": "Question",
+            "name": "question",
+            "type": "text",
+            "required": 1,
+            "default_value": "",
+            "placeholder": "Ex : Qu'est-ce qu'un diagnostic immobilier ?",
+            "maxlength": 255,
+            "wrapper": { "width": "100", "class": "", "id": "" }
+          },
+          {
+            "key": "field_pst_072",
+            "label": "Réponse",
+            "name": "answer",
+            "type": "wysiwyg",
+            "required": 1,
+            "default_value": "",
+            "tabs": "all",
+            "toolbar": "basic",
+            "media_upload": 0,
+            "delay": 0,
+            "wrapper": { "width": "100", "class": "", "id": "" }
+          }
+        ]
+      },
+      {
+        "key": "field_pst_008",
+        "label": "Titre 'Trouvez votre diagnostic...' (H2)",
+        "name": "9_trouvez_votre_diagnostic_",
+        "type": "text",
+        "instructions": "Titre H2 du bloc texte SEO sous la FAQ.",
+        "required": 0,
+        "default_value": "Trouvez votre diagnostic immobilier à Bordeaux",
+        "placeholder": "",
+        "maxlength": 255,
+        "wrapper": { "width": "", "class": "", "id": "" }
+      },
+      {
+        "key": "field_pst_009",
+        "label": "Texte SEO (paragraphe sous le titre Trouvez...)",
+        "name": "10_texte_votre_diagnostic",
+        "type": "wysiwyg",
+        "instructions": "Paragraphe SEO affiché sous le titre 'Trouvez votre diagnostic'. Pas de CTA ni d'encadré.",
+        "required": 0,
+        "default_value": "<p>À Bordeaux et dans toute la Gironde, les diagnostics immobiliers sont une étape incontournable de toute transaction. Qu'il s'agisse d'une vente, d'une mise en location ou d'une simple mise en conformité, la loi impose des contrôles précis réalisés par des professionnels certifiés. Faire appel à un diagnostiqueur local certifié vous garantit des rapports conformes aux exigences légales, une connaissance du bâti bordelais (immeubles haussmanniens, maisons de ville, constructions récentes), et une réactivité que les grandes enseignes nationales ne peuvent pas toujours offrir.</p>",
+        "tabs": "all",
+        "toolbar": "basic",
+        "media_upload": 0,
+        "delay": 0,
+        "wrapper": { "width": "", "class": "", "id": "" }
+      },
+      {
+        "key": "field_pst_010",
+        "label": "Texte section Gironde (wysiwyg)",
+        "name": "11_lieninternes",
+        "type": "wysiwyg",
+        "instructions": "Contenu HTML affiché sous le titre 'Diagnostic immobilier en Gironde'. Si vide, le texte statique Lormont s'affiche.",
+        "required": 0,
+        "default_value": "",
+        "tabs": "all",
+        "toolbar": "basic",
+        "media_upload": 0,
+        "delay": 0,
+        "wrapper": { "width": "", "class": "", "id": "" }
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "page_type",
+          "operator": "==",
+          "value": "front_page"
+        }
+      ],
+      [
+        {
+          "param": "post_type",
+          "operator": "==",
+          "value": "page"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Champs ACF de la page d'accueil — thème Pure Scrollytelling — auditetdiagnostics.fr",
+    "show_in_rest": 0,
+    "modified": 1741392000
+  }
+]
